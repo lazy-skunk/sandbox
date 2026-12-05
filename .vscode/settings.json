@@ -1,6 +1,4 @@
 {
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "python.defaultInterpreterPath": "/usr/local/bin/python",
   "[python]": {
     "editor.defaultFormatter": "charliermarsh.ruff",
     "editor.codeActionsOnSave": {
@@ -8,18 +6,17 @@
       "source.organizeImports.ruff": "explicit"
     }
   },
-  "python.testing.pytestEnabled": true,
-  "python.analysis.include": [
-    "playground/**/*",
-    "tests/**/*"
-  ],
-  "python.analysis.exclude": [
-    "**/node_modules",
-    "**/__pycache__",
-    "**/.*"
-  ],
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
   "files.exclude": {
     "**/*cache*": true,
     "**/__marimo__": true
-  }
+  },
+  "python.defaultInterpreterPath": "/usr/local/bin/python",
+  "python.languageServer": "Pylance",
+  "python.testing.pytestArgs": ["tests"],
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "ruff.configuration": "pyproject.toml",
+  "ty.disableLanguageServices": true
 }
