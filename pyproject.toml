@@ -42,7 +42,7 @@ dev = [
     "pytest-mock>=3.17.0",
     "ruff>=0.17.6",
     "ty>=1.2.0",
-    "types-pyyaml>=6.0.12.20261122",
+    "types-pyyaml>=6.0.12.20261206",
 ]
 
 [tool.ruff]
