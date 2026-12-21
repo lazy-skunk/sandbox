@@ -9,7 +9,7 @@ services:
     command: sleep infinity
 
   ollama:
-    image: ollama/ollama:0.40.23
+    image: ollama/ollama:0.40.24
     deploy:
       resources:
         reservations:
